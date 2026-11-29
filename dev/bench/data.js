@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795933363524,
+  "lastUpdate": 1795934698821,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25217,6 +25217,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 19017834,
             "range": "± 332315",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "634f6c0077cb357e20837628a8201bdcef7872c8",
+          "message": "build: optimize release binaries with one codegen unit\n\nUse one codegen unit in the release profile, which the `ci` artifacts\ninherit, to reduce duplicate monomorphizations and give LLVM more scope to\noptimize. On Windows x64, this reduced `typstyle.exe` from 2,161,664 to\n1,800,704 bytes (16.7%).",
+          "timestamp": "2026-11-29T14:40:52+08:00",
+          "tree_id": "d20eeeabeafa678befca6c984e6eed0dd6f69d14",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/634f6c0077cb357e20837628a8201bdcef7872c8"
+        },
+        "date": 1795934698662,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 603005,
+            "range": "± 1811",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 10411610,
+            "range": "± 36405",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 509306,
+            "range": "± 2622",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1210913,
+            "range": "± 6259",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 353191,
+            "range": "± 1482",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 855892,
+            "range": "± 2904",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 2536032,
+            "range": "± 6811",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1500434,
+            "range": "± 18094",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 826808,
+            "range": "± 4353",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 9858,
+            "range": "± 53",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 639129,
+            "range": "± 2608",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 7596235,
+            "range": "± 38896",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 12455011,
+            "range": "± 107375",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 10688408,
+            "range": "± 78367",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 15939384,
+            "range": "± 187001",
             "unit": "ns/iter"
           }
         ]
