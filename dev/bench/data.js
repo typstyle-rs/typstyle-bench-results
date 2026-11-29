@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795790649772,
+  "lastUpdate": 1795933363524,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25103,6 +25103,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 20466553,
             "range": "± 290133",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "4a6e897337521b4891257e61d823ca2c5afb3ed3",
+          "message": "fix(bench): benchmark the merge revision and report stripped size\n\nThe PR arm measured the fork head, but the report claims to describe\nwhat would land. Benchmark the proposed merge revision instead, derive\nthe base from its first parent for manual dispatches, and check out the\nbase repository at that revision so both arms measure the mergeable\nresult.\n\nThe size report used cargo-bloat's `file-size`, which on Linux includes\nthe debug info that the precompiled std contributes; a stripped ~2 MB\nartifact read as ~6.7 MB. Measure a debug-stripped copy\n(`strip --strip-debug`) so the size matches the shipped binary, and name\nthe profile in the report.\n\nDrop the now-redundant `CARGO_PROFILE_RELEASE_STRIP` override, since the\nrelease profile pins `strip = \"none\"`, and the unused `actions: read`\npermission.",
+          "timestamp": "2026-11-29T14:18:29+08:00",
+          "tree_id": "df7026d1ba3c184f70c4176b78aeee99f93ed854",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/4a6e897337521b4891257e61d823ca2c5afb3ed3"
+        },
+        "date": 1795933363017,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 798255,
+            "range": "± 4275",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 12134350,
+            "range": "± 202498",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 654977,
+            "range": "± 4367",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1642701,
+            "range": "± 11809",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 449036,
+            "range": "± 1852",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 1119931,
+            "range": "± 21976",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 3168852,
+            "range": "± 12942",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1999164,
+            "range": "± 7927",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 1077280,
+            "range": "± 18478",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 14731,
+            "range": "± 1052",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 819938,
+            "range": "± 2669",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 9250381,
+            "range": "± 73935",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 15044159,
+            "range": "± 152975",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 13229236,
+            "range": "± 115323",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 19017834,
+            "range": "± 332315",
             "unit": "ns/iter"
           }
         ]
