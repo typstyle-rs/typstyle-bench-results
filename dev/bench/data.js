@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795934698821,
+  "lastUpdate": 1796126869351,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25331,6 +25331,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 15939384,
             "range": "± 187001",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5e771889b7f414f6c5d8e32a76558d849d0e2847",
+          "message": "refactor(core): move formatting operations onto AST nodes (#548)\n\nFormatting logic lived in `PrettyPrinter::convert_*` methods, so the\nprinter owned every operation and enum dispatchers repeated the\n`@typstyle off` check. Give the operation to the nodes: each AST node\ntype implements `Format`, and the printer only supplies shared services\n(arena, config, attributes, layout helpers). Adding a node type no\nlonger requires a printer method. This also follows Typst evaluation's\npattern.\n\n`Format` extends `AstNode + Copy`, so an implementation is a cheap typed\nview over a `SyntaxNode`. `format_unchecked` is the node's conversion\nand assumes any disabled-region check has already run. `format` is the\nchecked entry point; its default body calls `format_unchecked`, and only\nentry and container-item types that `@typstyle off` can target override\nit to call `format_checked`. Enum types implement `Format` by matching\nto the concrete node and calling its `format_unchecked` after one shared\ncheck, so the check is not duplicated per arm and leaf or non-targetable\nnodes carry no disabled-path wrapper.\n\n`format_checked` runs `check_disabled` and then `format_unchecked`.\n`check_disabled` reads the one-byte `AttrStore::has_disabled` flag\ninline and calls an out-of-line cold helper only when it is set, keeping\nhash probing, verbatim conversion, and drop glue off the hot path. The\ncontract is that unchecked conversion is used only after a check at the\nsame node or by a caller that already checked, as `markup_body_reflow`\ndoes. `CodeBlock` keeps a body-level check because the directive can\ndisable the body rather than the block. New container nodes that can be\ndisabled must override `format`, or the directive silently stops\napplying to them.\n\nMoving the operation also removes monomorphized layout code: list/flow\nloops are non-generic, stateless item converters stay on function\npointers, and `dyn` producers avoid per-closure instantiations. We kept\nper-type overrides over an associated `const CHECK_DISABLED` because the\nconst form gave up inlining and measured larger (+512 B exe, +355 B\n`typstyle_core .text`).\n\nThe PR also bumps prettyless to 0.4.1 for the inline annotations the\nlayout loops rely on.",
+          "timestamp": "2026-12-01T20:03:18+08:00",
+          "tree_id": "f036cd96623313580ad54499e0bb8b0ae908b564",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/5e771889b7f414f6c5d8e32a76558d849d0e2847"
+        },
+        "date": 1796126869125,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 813928,
+            "range": "± 6892",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 11745548,
+            "range": "± 1307129",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 669748,
+            "range": "± 6719",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1632763,
+            "range": "± 20349",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 473859,
+            "range": "± 5463",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 1158451,
+            "range": "± 17299",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 3040726,
+            "range": "± 18039",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1963713,
+            "range": "± 18098",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 1108796,
+            "range": "± 25432",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 14715,
+            "range": "± 147",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 851086,
+            "range": "± 7421",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 10103789,
+            "range": "± 477227",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 16535315,
+            "range": "± 248885",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 13964674,
+            "range": "± 278405",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 21274976,
+            "range": "± 316402",
             "unit": "ns/iter"
           }
         ]
