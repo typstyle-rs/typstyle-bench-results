@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796126869351,
+  "lastUpdate": 1796188519562,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25445,6 +25445,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 21274976,
             "range": "± 316402",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "b5c1c87c33ca8a65228e7765e72b388700b83f0c",
+          "message": "feat(ci): report crate-level binary size changes\n\nReplace the collapsible top-20 crate text diff with a structured section\nin the benchmark comment: executable and `.text` totals, the core crate\n`.text`, a size/change table, a reduction/growth chart, and an\naccounting note when attributed crate sizes disagree with the measured\nsection.\n\nKeep `[Unknown]` and `typstyle_core` visible outside the top-size and\ntop-change selection. Cargo-bloat attributions can overlap, so report\ntheir sum separately instead of presenting it as the section size.\n\nUse the debug-stripped executable size and drop the temporary-file\n`diff` dependency. Format sizes natively, using exact bytes below\n1 KiB, and fix the report timestamp to UTC and relative result paths.\n\nDocument the comparison in the core benchmark guide.",
+          "timestamp": "2026-12-02T13:11:53+08:00",
+          "tree_id": "309de8ea41ca9d97c89361a784b21d75d2c17e30",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/b5c1c87c33ca8a65228e7765e72b388700b83f0c"
+        },
+        "date": 1796188519165,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 411016,
+            "range": "± 13492",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 6933101,
+            "range": "± 198081",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 335254,
+            "range": "± 8360",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 923096,
+            "range": "± 68692",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 226539,
+            "range": "± 3215",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 616772,
+            "range": "± 82435",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 1869547,
+            "range": "± 121333",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1175147,
+            "range": "± 31318",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 591162,
+            "range": "± 49200",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 9081,
+            "range": "± 294",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 431474,
+            "range": "± 9162",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 5736592,
+            "range": "± 157401",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 9177883,
+            "range": "± 226372",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 7872692,
+            "range": "± 153855",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 11343708,
+            "range": "± 886370",
             "unit": "ns/iter"
           }
         ]
