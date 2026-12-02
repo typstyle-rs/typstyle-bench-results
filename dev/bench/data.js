@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796206789843,
+  "lastUpdate": 1796211574134,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25673,6 +25673,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 14733627,
             "range": "± 693832",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "e370089ea7799287598c477538c2f7f81c313dc4",
+          "message": "feat(core): use compact layout for block equations\n\nBlock equations are now combinable arguments. A call whose last\nargument is a block equation can keep the opening delimiter on the call\nline instead of expanding the argument list and indenting the equation.",
+          "timestamp": "2026-12-02T19:36:00+08:00",
+          "tree_id": "1405cd180298aac4c1d009141d39cf08e78fee2a",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/e370089ea7799287598c477538c2f7f81c313dc4"
+        },
+        "date": 1796211573914,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 819937,
+            "range": "± 19554",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 13357659,
+            "range": "± 1082713",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 668238,
+            "range": "± 8156",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1653108,
+            "range": "± 30407",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 475367,
+            "range": "± 4428",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 1171265,
+            "range": "± 48793",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 3079599,
+            "range": "± 14751",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1983023,
+            "range": "± 17837",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 1122415,
+            "range": "± 14917",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 14747,
+            "range": "± 118",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 861627,
+            "range": "± 13312",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 9988594,
+            "range": "± 381572",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 17014742,
+            "range": "± 385002",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 14937225,
+            "range": "± 275337",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 20993139,
+            "range": "± 128528",
             "unit": "ns/iter"
           }
         ]
