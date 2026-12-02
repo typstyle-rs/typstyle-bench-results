@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796188519562,
+  "lastUpdate": 1796206789843,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25559,6 +25559,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 11343708,
             "range": "± 886370",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "beed1a7801bc442061ce1e76ff93c0755b776bef",
+          "message": "feat: add math formatting policy\n\nAdd a single `math_formatting` policy ordered from most to least\nformatting: `full` (default), `unaligned`, and `preserve`. `full` lays\nout math and pads `&` alignment points into a grid. `unaligned` formats\nmath tokens without the grid. `preserve` copies each equation's source\ntext verbatim, including spacing, line breaks, comments, and embedded\ncode.\n\nPreservation is strict: an enclosing layout may move the equation's\nopening line, but the equation lines are never reindented. Range\nformatting treats a preserved equation as one unit, so selections inside\nit produce no edit.",
+          "timestamp": "2026-12-02T18:16:28+08:00",
+          "tree_id": "51cd215dd200a7f76e47799851032a635ba943ba",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/beed1a7801bc442061ce1e76ff93c0755b776bef"
+        },
+        "date": 1796206789518,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 466602,
+            "range": "± 19196",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 8441428,
+            "range": "± 1041048",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 381431,
+            "range": "± 17060",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1065999,
+            "range": "± 32915",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 258149,
+            "range": "± 9996",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 727004,
+            "range": "± 20102",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 2152131,
+            "range": "± 42960",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1327988,
+            "range": "± 56357",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 663965,
+            "range": "± 38045",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 9905,
+            "range": "± 277",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 499758,
+            "range": "± 20675",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 7528057,
+            "range": "± 541229",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 12281508,
+            "range": "± 502784",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 10337777,
+            "range": "± 665753",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 14733627,
+            "range": "± 693832",
             "unit": "ns/iter"
           }
         ]
