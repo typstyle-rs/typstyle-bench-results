@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796211574134,
+  "lastUpdate": 1796215293086,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25787,6 +25787,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 20993139,
             "range": "± 128528",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "d9ab8978572cc98ee2662dcfdcec61fb3402b04e",
+          "message": "fix: treat multiline strings as unflattenable\n\nMultiline string literals were emitted as single-line text, so an\nenclosing group could stay flat even though the rendered string spans\nlines. Emit them as multiline documents instead, which makes enclosing\nlayouts expand while preserving the literal string bytes and their\nwhitespace.",
+          "timestamp": "2026-12-02T20:37:57+08:00",
+          "tree_id": "3a060a356d79c4184cc87859acf73eebcd4f22a6",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/d9ab8978572cc98ee2662dcfdcec61fb3402b04e"
+        },
+        "date": 1796215292897,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 810924,
+            "range": "± 11595",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 10738707,
+            "range": "± 79842",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 671335,
+            "range": "± 18456",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1648033,
+            "range": "± 27736",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 474209,
+            "range": "± 3091",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 1160702,
+            "range": "± 17304",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 3062108,
+            "range": "± 20837",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1958268,
+            "range": "± 14822",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 1112442,
+            "range": "± 19556",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 14883,
+            "range": "± 39",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 852746,
+            "range": "± 4659",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 9335092,
+            "range": "± 67687",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 15530782,
+            "range": "± 202185",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 13414724,
+            "range": "± 129403",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 19515726,
+            "range": "± 106474",
             "unit": "ns/iter"
           }
         ]
