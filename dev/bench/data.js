@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796215293086,
+  "lastUpdate": 1796381786308,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -25901,6 +25901,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 19515726,
             "range": "± 106474",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "d5a593b0cfc76e7afa7e9b293bff701bc2d70d3d",
+          "message": "feat(core): break if-chains consistently\n\nFormat if-else chains whose immediate branch bodies are all code blocks\nas one group: every nonempty branch block either stays flat or expands\nwith its body on separate lines. A block whose body starts on a new line\nor contains comments, a forced break between branches, or content that\ndoes not fit expands the whole chain; empty branches remain `{}`.\nConditions and block contents keep their own layout decisions, and\nnested chains remain independently grouped.\n\nA bare `if`, a chain with content-block branches, suppressed breaks, or\nformat-disabled branches keeps per-block layout. The fallback walks the\ndirect `else if` spine so a later all-code suffix is not grouped on its\nown.\n\nFixes #348.",
+          "timestamp": "2026-12-04T18:52:03+08:00",
+          "tree_id": "aef030517570627fda2c1819c812c0e01c67be05",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/d5a593b0cfc76e7afa7e9b293bff701bc2d70d3d"
+        },
+        "date": 1796381786008,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 620637,
+            "range": "± 13425",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 9616364,
+            "range": "± 285343",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 491126,
+            "range": "± 7104",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1268556,
+            "range": "± 31033",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 311910,
+            "range": "± 6795",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 854788,
+            "range": "± 20249",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 2442526,
+            "range": "± 190339",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1538592,
+            "range": "± 24227",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 843990,
+            "range": "± 23709",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 11710,
+            "range": "± 64",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 605680,
+            "range": "± 6817",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 8156433,
+            "range": "± 471198",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 13578314,
+            "range": "± 390032",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 11786376,
+            "range": "± 489036",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 16828338,
+            "range": "± 373901",
             "unit": "ns/iter"
           }
         ]
