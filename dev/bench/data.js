@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796445801733,
+  "lastUpdate": 1796449117346,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -26129,6 +26129,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 14097344,
             "range": "± 1020483",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "979d07187e5260d05c1cba8dad27f70a863d91d7",
+          "message": "feat(cli): respect ignore files during file discovery\n\nDirectory discovery now honors `.ignore`, `.gitignore`, and Git's local\nexcludes, while explicitly named files and directories keep their\ncurrent handling. Rules resolve hierarchically: ancestor `.ignore`\nlookup stops at the enclosing repository root, and entering a nested\nrepository suspends the outer Git rules until the walk leaves it again.\nHidden entries are skipped regardless of ignore-file negations, and\nsymlinked roots still pick up their own rules.\n\n`--no-respect-ignore-files` disables ignore-file filtering and leaves\nextension filtering, hidden-entry handling, and symlink traversal\nunchanged. Global Git excludes are deliberately not read, so selection\ndoes not depend on the machine; repository-local configuration,\n`core.ignoreCase`, and the index are not consulted.\n\nUse `gix-ignore` for pattern matching to avoid the dependency weight of\nthe `ignore` crate, which pulls in a full regex engine that gitignore\nsyntax does not need. Discovery errors, including a dangling escape in\nan ignore rule or an unreadable directory, abort with exit code `2`\nbefore any file is written; unreadable ignore files leave their rules\nunapplied without a diagnostic.",
+          "timestamp": "2026-12-05T13:35:09+08:00",
+          "tree_id": "4de99b49d84fea9a2c683f7baec057def974ff73",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/979d07187e5260d05c1cba8dad27f70a863d91d7"
+        },
+        "date": 1796449116844,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 405926,
+            "range": "± 7235",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 7190432,
+            "range": "± 558740",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 329348,
+            "range": "± 16477",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 934667,
+            "range": "± 8187",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 239228,
+            "range": "± 3586",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 651824,
+            "range": "± 24864",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 1950192,
+            "range": "± 57362",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1221600,
+            "range": "± 16595",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 637198,
+            "range": "± 3925",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 9028,
+            "range": "± 752",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 458701,
+            "range": "± 6639",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 7468670,
+            "range": "± 243179",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 11209274,
+            "range": "± 272561",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 9719395,
+            "range": "± 244466",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 13821397,
+            "range": "± 3174662",
             "unit": "ns/iter"
           }
         ]
