@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796381786308,
+  "lastUpdate": 1796445801733,
   "repoUrl": "https://github.com/typstyle-rs/typstyle",
   "entries": {
     "Rust Benchmark": [
@@ -26015,6 +26015,120 @@ window.BENCHMARK_DATA = {
             "name": "typst-docs/wrap/fill-sentence",
             "value": 16828338,
             "range": "± 373901",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "quadnucyard@gmail.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "committer": {
+            "email": "50077758+QuadnucYard@users.noreply.github.com",
+            "name": "QuadnucYard",
+            "username": "QuadnucYard"
+          },
+          "distinct": true,
+          "id": "65fe213da108faec9af0ec99afd9bfc03f7a1971",
+          "message": "refactor(cli): drop immature unaligned math formatting mode\n\nRemove `MathFormattingMode::Unaligned`, so `--math-formatting` accepts\nonly `full` and `preserve`. The `unaligned` design is not mature enough\nto expose on the CLI yet. The core `MathFormatting::Unaligned` variant\nstays available.",
+          "timestamp": "2026-12-05T12:39:54+08:00",
+          "tree_id": "0f0e6bceb709c6731b188732c3feb8df1255c81f",
+          "url": "https://github.com/typstyle-rs/typstyle/commit/65fe213da108faec9af0ec99afd9bfc03f7a1971"
+        },
+        "date": 1796445801383,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "pretty-undergraduate-math",
+            "value": 544374,
+            "range": "± 15891",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cpe",
+            "value": 9426679,
+            "range": "± 85127",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-cetz-manual",
+            "value": 472348,
+            "range": "± 28106",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-codly",
+            "value": 1123722,
+            "range": "± 34494",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-diagram",
+            "value": 330469,
+            "range": "± 24508",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-fletcher-draw",
+            "value": 802237,
+            "range": "± 69385",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-tablex",
+            "value": 2350589,
+            "range": "± 80586",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-core",
+            "value": 1402563,
+            "range": "± 66052",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-touying-utils",
+            "value": 775365,
+            "range": "± 21430",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-deep-nested-args",
+            "value": 9240,
+            "range": "± 298",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "pretty-ai-comprehensive-showcase",
+            "value": 605583,
+            "range": "± 32281",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/all",
+            "value": 7063869,
+            "range": "± 365854",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill",
+            "value": 11311071,
+            "range": "± 395169",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/sentence",
+            "value": 9865428,
+            "range": "± 542030",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "typst-docs/wrap/fill-sentence",
+            "value": 14097344,
+            "range": "± 1020483",
             "unit": "ns/iter"
           }
         ]
